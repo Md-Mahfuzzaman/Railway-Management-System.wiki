@@ -12,7 +12,7 @@ Prepared by
 
  Contents
 
-1. Introduction
+## 1. Introduction
   1.1 Purpose
   1.2 Intended Audience  
   1.3 Intended Use
