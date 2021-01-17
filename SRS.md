@@ -49,12 +49,12 @@ Prepared by
 ## 2. Overall Description
 
 # 2.1 User Classes and Characteristics:    
-# 2.1.1 Admin: They will have access to all basic functions of the software and will be in charge of reviewing the weekly reports and submitting them once checked thoroughly.
- # 2.1.2 Employee: The employee will be able to sign in and sign out. They will be able to see their reports but not modify in any way.
-# 2.1.3 System: The system’s job is to perform the product functions and respond appropriately to the admin and employee queries.
-# 2.2 User Needs: It is simple to understand and can be used by anyone who is not even familiar with simple employees system. It is user friendly and just asks the user to follow step by step operations by giving him few options. It is fast and can perform many operations of a company.
-# 2.3 Operating Environment: The system should operate on Windows, Mac, Android, IOS. This is so that all employees can be accommodated. However, as office work is limited when performing on a phone, the ideal operating environment will be on a PC, so either Windows or Mac.
-# 2.4   Constraints: Hardware limitations will be the biggest issue, as if an employee does decide to work on their phones, they must do so with a degree of flexibility as they can be accommodated only so much.
+ 2.1.1 Admin: They will have access to all basic functions of the software and will be in charge of reviewing the weekly reports and submitting them once checked thoroughly.
+  2.1.2 Employee: The employee will be able to sign in and sign out. They will be able to see their reports but not modify in any way.
+ 2.1.3 System: The system’s job is to perform the product functions and respond appropriately to the admin and employee queries.
+ 2.2 User Needs: It is simple to understand and can be used by anyone who is not even familiar with simple employees system. It is user friendly and just asks the user to follow step by step operations by giving him few options. It is fast and can perform many operations of a company.
+ 2.3 Operating Environment: The system should operate on Windows, Mac, Android, IOS. This is so that all employees can be accommodated. However, as office work is limited when performing on a phone, the ideal operating environment will be on a PC, so either Windows or Mac.
+ 2.4   Constraints: Hardware limitations will be the biggest issue, as if an employee does decide to work on their phones, they must do so with a degree of flexibility as they can be accommodated only so much.
 # 2.5 Assumptions: 
 2.5.1. It is assumed that the user is familiar with the basic computer fundamentals. 
 2.5.2. Timely backup of data should be taken to avoid data loss in case of system crash. 
@@ -67,10 +67,10 @@ Prepared by
 
 ## 3. Functional Requirements
 
-# 3.1. User Interfaces: The following images are some examples of what we are trying to achieve:
+ 3.1. User Interfaces: The following images are some examples of what we are trying to achieve:
 
 
-# 3.1.1. LOGIN PAGE
+ 3.1.1. LOGIN PAGE
 User name:
 
 Password:
@@ -78,11 +78,11 @@ Password:
  
 
 
-# 3.2. Hardware Interfaces: The system will gather data from the monitor. The system will ideally also gather data from the input devices. This will help the system calculate the working hours of the employee. All the inputs will not be used and there will be algorithms to ensure that the system does not store more data than necessary.
-# 3.3. Software Interfaces: For now we will assume that all the employees will use Microsoft Office and some internet browser. For the browser, we may add a browser integration. For Office, we will take help from the browser.
-# 3.4. Communications Interfaces: The software must send emails to notify either the admin or employees of certain situations. The software may email employees reports to the admin, it may send the employee report to the employee so that they may review their work etc.
-# 3.5. Some   business requirements have not been mentioned as this software is not being made for commercial use. As such, if a company were to approach for use of the product, business requirements will be determined through meeting with them.
-# 3.6. Legal requirements have not been mentioned either. While copyright law and such may be acquired, we are creating the software as open-source software and so legal requirements may not apply
+ 3.2. Hardware Interfaces: The system will gather data from the monitor. The system will ideally also gather data from the input devices. This will help the system calculate the working hours of the employee. All the inputs will not be used and there will be algorithms to ensure that the system does not store more data than necessary.
+ 3.3. Software Interfaces: For now we will assume that all the employees will use Microsoft Office and some internet browser. For the browser, we may add a browser integration. For Office, we will take help from the browser.
+3.4. Communications Interfaces: The software must send emails to notify either the admin or employees of certain situations. The software may email employees reports to the admin, it may send the employee report to the employee so that they may review their work etc.
+ 3.5. Some   business requirements have not been mentioned as this software is not being made for commercial use. As such, if a company were to approach for use of the product, business requirements will be determined through meeting with them.
+ 3.6. Legal requirements have not been mentioned either. While copyright law and such may be acquired, we are creating the software as open-source software and so legal requirements may not apply
 
 ## 4.  Nonfunctional Requirements
 
