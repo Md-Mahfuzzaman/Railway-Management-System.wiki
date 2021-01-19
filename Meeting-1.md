@@ -1,4 +1,4 @@
-Date/Location: 15-01-2021, on Google Meet.
+Date/Location: 10-12-2020, on Google Meet.
 
 Start Time: 7:00 pm
 
