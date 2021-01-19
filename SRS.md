@@ -51,9 +51,12 @@ Prepared by
 ### 2.1 User Classes and Characteristics:    
 2.1.1 Admin: This page acts as a admin dashboard for the Admin. It contains several information like- set fare query, set train information, set train route, purchase history and admin profiles. If user clicks on any of this options they will be redirected to that page.
  2.1.2 User panel: This page acts as a dashboard for the user. It contains several information like- fare query, train information & route, purchase ticket, purchase history and contact us. If user clicks on any of this options they will be redirected to that page.
-### 2.2 User Needs: It is simple to understand and can be used by anyone who is not even familiar with simple  system. It is user friendly and just asks the user to follow step by step operations by giving him few options. It is fast and can perform many operations.
-### 2.3 Operating Environment: The system should operate on Windows, Mac, Android, IOS. This is so that all employees can be accommodated. However, as office work is limited when performing on a phone, the ideal operating environment will be on a PC, so either Windows or Mac.
-### 2.4   Constraints: Hardware limitations will be the biggest issue. The passengers will need to register in the website to access all the things. Admin will basically monitor and maintain the whole system.
+### 2.2 User Needs:
+ It is simple to understand and can be used by anyone who is not even familiar with simple  system. It is user friendly and just asks the user to follow step by step operations by giving him few options. It is fast and can perform many operations.
+### 2.3 Operating Environment:
+ The system should operate on Windows, Mac, Android, IOS. This is so that all employees can be accommodated. However, as office work is limited when performing on a phone, the ideal operating environment will be on a PC, so either Windows or Mac.
+### 2.4   Constraints: 
+Hardware limitations will be the biggest issue. The passengers will need to register in the website to access all the things. Admin will basically monitor and maintain the whole system.
 ### 2.5 Assumptions: 
 2.5.1. It is assumed that the user is familiar with the basic computer fundamentals. 
 2.5.2. Timely backup of data should be taken to avoid data loss in case of system crash. 
@@ -67,7 +70,8 @@ Prepared by
 
 ## 3. Functional Requirements
 
-### 3.1. User Interfaces: The following images are some examples of what we are trying to achieve:
+### 3.1. User Interfaces: 
+The following images are some examples of what we are trying to achieve:
 
 
 3.1.1. SIGNIN PAGE
@@ -77,9 +81,12 @@ Password:
 
  
 3.1.2. Sign up: Register as a new user  needs username and new password to register. Users must give their email ID. User can fill other information if s/he wants.
-### 3.2. Hardware Interfaces: The system will gather data from the monitor. The system will ideally also gather data from the input devices. All the inputs will not be used and there will be algorithms to ensure that the system does not store more data than necessary.
-### 3.3. Software Interfaces: For now we will assume that all the user will use Microsoft Office and some internet browser. For the browser, we may add a browser integration. For Office, we will take help from the browser.
-### 3.4. Communications Interfaces: The software must send emails to notify either the admin or user of certain situations. The software may email  reports to the admin, it may send the user report to the user so that they may review their work etc.
+### 3.2. Hardware Interfaces: 
+The system will gather data from the monitor. The system will ideally also gather data from the input devices. All the inputs will not be used and there will be algorithms to ensure that the system does not store more data than necessary.
+### 3.3. Software Interfaces:
+ For now we will assume that all the user will use Microsoft Office and some internet browser. For the browser, we may add a browser integration. For Office, we will take help from the browser.
+### 3.4. Communications Interfaces:
+ The software must send emails to notify either the admin or user of certain situations. The software may email  reports to the admin, it may send the user report to the user so that they may review their work etc.
 3.5. Some   business requirements have not been mentioned as this software is not being made for commercial use. As such, if a company were to approach for use of the product, business requirements will be determined through meeting with them.
 3.6. Legal requirements have not been mentioned either. While copyright law and such may be acquired, we are creating the software as open-source software and so legal requirements may not apply
 
@@ -98,7 +105,8 @@ Loss of data from the server being offline is a possibility. So the server must 
     4.3.4. If login attempts are failed three times consecutively, the user will be locked out of their account. They will have to then verify themselves using an OTP and a PIN issued during the time of account creation.
     4.3.5. Forgotten passwords will be resolved by the OTP.
     4.3.6. Any issued OTP will last for 5 minutes.
-### 4.4. Software Quality Attributes: The main focus will be on the following:
+### 4.4. Software Quality Attributes:
+ The main focus will be on the following:
     4.4.1. Adaptability: We will try to make the software as generic as possible so that it can be adapted to suit the needs of individual businesses. The core functionality of the product will not change however.
     4.4.2. Flexibility: There will also be as much flexibility as possible. Changes can be made without losing the core function of the software and the software can even be improved through in-house tinkering with the source code. There will be some information in a readme file with the software detailing the things that should not be changed in the code.
     4.4.3. Maintainability: Without a high degree of maintainability a product is functionally useless. We hope to achieve a high level of maintainability to satisfy the business or company.
@@ -107,7 +115,8 @@ Loss of data from the server being offline is a possibility. So the server must 
             4.5.1. Admins will receive admin functionality. Which means that apart from logging in and out, they will be able to edit the reports made by the system. They will be the sole people responsible for submitting the report.
             4.5.2. Employees will be able to log in and out. They will be able to clock in, which will be the cue for the system to start monitoring. 6.
 
-### Future Plan: Due to the constraint of time we can’t include some more features. But in future we will add some features in this project like GPS for tracking the train, google logging system, payment method, make an android app and many other things.
+### Future Plan:
+ Due to the constraint of time we can’t include some more features. But in future we will add some features in this project like GPS for tracking the train, google logging system, payment method, make an android app and many other things.
 
 
 
