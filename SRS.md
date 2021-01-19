@@ -58,6 +58,8 @@ Prepared by
 ### 2.4   Constraints: 
 Hardware limitations will be the biggest issue. The passengers will need to register in the website to access all the things. Admin will basically monitor and maintain the whole system.
 ### 2.5 Assumptions: 
+
+***
 2.5.1. It is assumed that the user is familiar with the basic computer fundamentals. 
 2.5.2. Timely backup of data should be taken to avoid data loss in case of system crash. 
 2.5.3. The use of pirated software should be avoided as it may lead to data loss and system crashes due to viral infections. 
