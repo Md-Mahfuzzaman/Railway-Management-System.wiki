@@ -25,8 +25,6 @@ It may seem that this will require a lot of time, but this impression is wrong. 
 Let's start with a small example: a string class. First, we create a bunch of functions declarations to work on a string:
 
 <?php
-
-***
 class String
 {
  //contains the internal data
