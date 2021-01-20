@@ -58,3 +58,26 @@ Try keep all selectors loosely grouped into modules where possible and avoid hav
 Instead here we would create a dataset “module” and styling the item outside of the container allows you to use it on it’s own e.g. on a dataset page.In the same vein use classes make the styles more robust, especially where the HTML may change.
 we may use pseudo selectors to keep the HTML clean.However this will break any time the HTML changes for example if an item is added or removed. Instead we can use class names to ensure the icons always match the elements.
 Also ids should not be used in selectors as it makes it far too difficult to override later in the cascade.
+
+### HTML
+### Validation
+
+All HTML pages should be verified against the W3C validator to ensure that the markup is well formed. This in and of itself is not directly indicative of good code, but it helps to weed out problems that are able to be tested via automation. It is no substitute for manual code review. (For other validators, see HTML Validation in the Codex.)
+
+### Self-closing Elements #Self-closing Elements
+
+All tags must be properly closed. For tags that can wrap nodes such as text or other elements, termination is a trivial enough task. For tags that are self-closing, the forward slash should have exactly one space preceding it.
+
+### Attributes and Tags
+
+All tags and attributes must be written in lowercase. Additionally, attribute values should be lowercase when the purpose of the text therein is only to be interpreted by machines. For instances in which the data needs to be human readable, proper title capitalization should be followed.
+
+### Quotes
+
+According to the W3C specifications for XHTML, all attributes must have a value, and must use double- or single-quotes (source).In HTML, attributes do not all have to have values, and attribute values do not always have to be quoted. While all of the examples above are valid HTML, failing to quote attributes can lead to security vulnerabilities. Always quote attributes.
+
+### Indentation
+
+As with PHP, HTML indentation should always reflect logical structure. Use tabs and not spaces.
+
+When mixing PHP and HTML together, indent PHP blocks to match the surrounding HTML code. Closing PHP blocks should match the same indentation level as the opening block.
