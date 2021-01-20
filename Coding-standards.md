@@ -59,7 +59,7 @@ Instead here we would create a dataset “module” and styling the item outside
 we may use pseudo selectors to keep the HTML clean.However this will break any time the HTML changes for example if an item is added or removed. Instead we can use class names to ensure the icons always match the elements.
 Also ids should not be used in selectors as it makes it far too difficult to override later in the cascade.
 
-### HTML
+#  HTML
 ### Validation
 
 All HTML pages should be verified against the W3C validator to ensure that the markup is well formed. This in and of itself is not directly indicative of good code, but it helps to weed out problems that are able to be tested via automation. It is no substitute for manual code review. (For other validators, see HTML Validation in the Codex.)
