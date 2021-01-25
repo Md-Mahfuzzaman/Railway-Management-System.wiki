@@ -1,1 +1,1 @@
-Welcome to the PROJECT wiki!
+Welcome to the RAILWAY MANAGEMENT SYSTEM wiki!
