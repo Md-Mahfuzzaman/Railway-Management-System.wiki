@@ -5,7 +5,7 @@ For
 Prepared by
             Jarin Tasnim Mim
             Md.Mahfuzzaman
-            Md.tarequl Islam Sarker          
+            Md.Tarequl Islam Sarker          
            ###  North South University
             07/12/20
 
